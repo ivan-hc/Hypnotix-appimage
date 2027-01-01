@@ -1,8 +1,4 @@
-This repository creates and distributes the unofficial Appimage of Hypnotix.
-
-From here you can download the scripts to build from Debian Stable and on top of [JuNest](https://github.com/fsquillace/junest), the lightweight Arch Linux based distro that runs, without root privileges, on top of any other Linux distro.
-
-If you are an Nvidia user, for the JuNest-based build, hardware accelleration is provided by [Conty](https://github.com/Kron4ek/Conty). At first start it will install Nvidia drivers locally to allow the builtin Arch Linux container the use of hardware accelleration.
+This repository creates and distributes the unofficial AppImage of Hypnotix built and on top of [JuNest](https://github.com/fsquillace/junest), the lightweight Arch Linux based distro that runs, without root privileges, on top of any other Linux distro.
 
 ------------------------------------------------------------------------
 
